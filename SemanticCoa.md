@@ -7,6 +7,7 @@ I chose the following vocabularies for initial research and implementation:
 
  - [bib.schema.org (bib)](https://www.w3.org/community/schemabibex/wiki/Bib.schema.org-1.0)
  - [Comic Book Ontology (cbo)](https://comicmeta.org/cbo/)
+ - [schema.org (schema)](https://schema.org)
  - [Dublin Core (dc)](http://dublincore.org/documents/dces/)
  - [Prism](http://www.prismstandard.org/specifications/3.0/)
 
@@ -21,3 +22,9 @@ The publication concept is the same of a `bib:ComicSeries`.
 |-----------------|------------------|----------|
 | circulation     | ?                |used only in one publication `fi/TS`|
 | countrycode     | cbo:country ||
+| languagecode    | schema:inLanguage |must conform to BCP47, mostly seem already fine|
+| numbersarefake  | ?                ||
+| publicationcode | dc:identifier ||
+| publicationcomment| schema:comment ||
+| size            | dc:format ||
+| title           | schema:name ||
