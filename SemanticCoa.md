@@ -28,3 +28,10 @@ The publication concept is the same of a `bib:ComicSeries`.
 | publicationcomment| schema:comment ||
 | size            | dc:format ||
 | title           | schema:name ||
+
+Other attributes taken from related tables:
+
+|table | column | semantic mapping | comments |
+|------|--------|------------------|----------|
+|inducks_publicationname| publicationname | schema:alternateName| one-to-many|
+|inducks_publicationcategory|category|schema:category|one-to-many, schema defines the property for `schema:Product` it seems no hurt adding this type too|
