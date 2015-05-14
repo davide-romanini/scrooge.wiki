@@ -34,4 +34,7 @@ Other attributes taken from related tables:
 |table | column | semantic mapping | comments |
 |------|--------|------------------|----------|
 |inducks_publicationname| publicationname | schema:alternateName| one-to-many|
-|inducks_publicationcategory|category|schema:category|one-to-many, schema defines the property for `schema:Product` it seems no hurt adding this type too|
+|inducks_publicationcategory|category|schema:category|one-to-many|
+|indujcks_publicationurl|url|schema:url|one-to-many, dereferencing `sitecode+url`|
+
+`schema:category` is defined for `schema:Product`. We should add this type too.
