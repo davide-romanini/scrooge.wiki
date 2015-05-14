@@ -33,8 +33,9 @@ Other attributes taken from related tables:
 
 |table | column | semantic mapping | comments |
 |------|--------|------------------|----------|
-|inducks_publicationname| publicationname | schema:alternateName| one-to-many|
-|inducks_publicationcategory|category|schema:category|one-to-many|
-|indujcks_publicationurl|url|schema:url|one-to-many, dereferencing `sitecode+url`|
+|publicationname| publicationname | schema:alternateName| one-to-many|
+|publicationcategory|category|schema:category|one-to-many|
+|publicationurl|url|schema:url|one-to-many, dereferencing `sitecode+url`|
+|publicationjob|personcode|schema:contributor|always maintainer, no comments, using roles|
 
 `schema:category` is defined for `schema:Product`. We should add this type too.
