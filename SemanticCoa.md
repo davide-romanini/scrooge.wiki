@@ -37,5 +37,12 @@ Other attributes taken from related tables:
 |publicationcategory|category|schema:category|one-to-many|
 |publicationurl|url|schema:url|one-to-many, dereferencing `sitecode+url`|
 |publicationjob|personcode|schema:contributor|always maintainer, no comments, using roles|
+|publishingjob|publisherid|schema:publisher|inferred from related issues|
 
 `schema:category` is defined for `schema:Product`. We should add this type too.
+
+### Examples
+
+```
+  <#PM> a bib:ComicSeries  
+```
