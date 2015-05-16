@@ -42,7 +42,29 @@ Other attributes taken from related tables:
 `schema:category` is defined for `schema:Product`. We should add this type too.
 
 ### Examples
-
+Paperino & C, see http://coa.inducks.org/publication.php?c=it/PA
 ```
-  <#PM> a bib:ComicSeries  
+{
+  "@id": "#it/PA",
+  "@type": ["bib:ComicSeries", "schema:Product"],
+  "cbo:country": "it", 
+  "schema:inLanguage": "it",
+  "dc:identifier": "it/PA",
+  "schema:comment": "[Italian version of "Anders And & C.", almost all issues have a giveaway. The title changes from "Paperino & C." to just "Paperino" from issue #57.]",
+  "dc:format": "18x25cm",
+  "schema:name": "Paperino & C.",
+  "schema:alternateName": "Paperino",
+  "schema:category": "Testate regolari cessate",
+  "schema:URL": "http://example.com/paperino-e-c",
+  "schema:contributor": {
+    "@type": "schema:Role",
+    "schema:roleName": "maintainer",
+    "schema:contributor: {
+      "@type": "schema:Person",
+      "schema:name": "Francesco Spreafico",
+      "dc:identifier": "FSp"
+    }
+  },
+  "schema:publisher": "Mondadori"
+}
 ```
