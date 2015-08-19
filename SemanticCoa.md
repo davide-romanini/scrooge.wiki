@@ -46,25 +46,28 @@ Paperino & C, see http://coa.inducks.org/publication.php?c=it/PA
 ```
 {
   "@id": "#it/PA",
-  "@type": ["bib:ComicSeries", "schema:Product"],
-  "cbo:country": "it", 
-  "schema:inLanguage": "it",
-  "dc:identifier": "it/PA",
-  "schema:comment": "[Italian version of "Anders And & C.", almost all issues have a giveaway. The title changes from "Paperino & C." to just "Paperino" from issue #57.]",
+  "@type": [
+    "bib:ComicSeries",
+    "schema:Product"
+  ],
+  "cbo:country": "it",
   "dc:format": "18x25cm",
-  "schema:name": "Paperino & C.",
+  "dc:identifier": "it/PA",
+  "schema:URL": "http://example.com/paperino-e-c",
   "schema:alternateName": "Paperino",
   "schema:category": "Testate regolari cessate",
-  "schema:URL": "http://example.com/paperino-e-c",
+  "schema:comment": "[Italian version of \"Anders And & C.\", almost all issues have a giveaway. The title changes from \"Paperino & C.\" to just \"Paperino\" from issue #57.]",
   "schema:contributor": {
     "@type": "schema:Role",
-    "schema:roleName": "maintainer",
-    "schema:contributor: {
+    "schema:contributor": {
       "@type": "schema:Person",
-      "schema:name": "Francesco Spreafico",
-      "dc:identifier": "FSp"
-    }
+      "dc:identifier": "FSp",
+      "schema:name": "Francesco Spreafico"
+    },
+    "schema:roleName": "maintainer"
   },
+  "schema:inLanguage": "it",
+  "schema:name": "Paperino & C.",
   "schema:publisher": "Mondadori"
 }
 ```
